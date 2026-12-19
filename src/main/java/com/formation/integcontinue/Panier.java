@@ -26,6 +26,6 @@ public class Panier {
 
     public BigDecimal totalTtc() {
         BigDecimal tva = totalHt.multiply(tauxTva).divide(BigDecimal.valueOf(100));
-        return totalHt.add(tva).setScale(2, RoundingMode.HALF_UP);
+        return totalHt.setScale(2, RoundingMode.HALF_UP);
     }
 }
