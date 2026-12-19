@@ -10,6 +10,8 @@ Projet de démonstration Git (semaine 1) et intégration continue avec Jenkins (
 ## Commandes
 
 ```bash
+git clone https://github.com/Ariellenout/helloworldapp.git
+cd helloworldapp
 mvn clean package                      # compile, teste et crée le JAR
 java -jar target/helloworldapp.jar     # lance l'application
 ```
